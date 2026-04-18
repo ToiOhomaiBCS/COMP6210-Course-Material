@@ -2,7 +2,7 @@
     "name": "mytest/phptest101",
     "description": "Learning PHPUnit",
     "require": {
-        "phpunit/phpunit": "^8.2"
+        "phpunit/phpunit": "^12.5"
     },
     "autoload": {
         "psr-4": {
